@@ -85,4 +85,21 @@ export const pixelIcons: Record<string, PixelIconData | undefined> = {
     ],
     palette: { X: '#c9553a' },
   },
+  // Elevador Lacerda: a torre art déco liga a Cidade Baixa às casinhas coloridas do Pelourinho, lá em cima
+  ssa: {
+    label: 'Elevador Lacerda',
+    rows: [
+      '..TT....................',
+      '.TTTT........RRYYYPPRRR.',
+      '.TwwTKKKKKKKKRwYwYPwRwR.',
+      '.TTTT.......GGGGGGGGGGGG',
+      '.TwwT......GGGGGGGGGGGGG',
+      '.TTTT.....GGGGGGGGGGGGGG',
+      '.TwwT....GGGGGGGGGGGGGGG',
+      '.TTTT...GGGGGGGGGGGGGGGG',
+      '.TwwT...GGGGGGGGGGGGGGGG',
+      'ffffffffGGGGGGGGGGGGGGGG',
+    ],
+    palette: { T: '#f1ead8', w: '#90a9df', K: '#c9ccd4', R: '#c9553a', Y: '#e0c046', P: '#2f529e', G: '#3f6b4a', f: '#5d6578' },
+  },
 };
