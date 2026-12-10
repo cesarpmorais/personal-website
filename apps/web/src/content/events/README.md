@@ -12,7 +12,7 @@ src/content/events/
 ```
 
 - **Fotos:** `.jpeg`, `.jpg`, `.png` ou `.webp`. A ordem é a alfabética, então use `01`, `02`, `03`… Todas aparecem na pilha de polaroids.
-- **Cidade:** use o id de uma cidade de `src/content/cities.yaml` (`bh`, `sp`, `sf`). Para uma cidade nova, adicione um bloco lá com nome, sigla e coordenadas.
+- **Cidade:** use o id de uma cidade de `src/content/cities.yaml` (`bh`, `sp`, `sf`, `ssa`). Para uma cidade nova, adicione um bloco lá com nome, sigla e coordenadas.
 - A ordem na página é pela data (`start`), do mais recente para o mais antigo. O ano gigante entre os eventos aparece sozinho.
 
 ## `index.md`

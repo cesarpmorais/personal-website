@@ -23,3 +23,9 @@ sf:
   short: SF
   lat: 37.7749
   lon: -122.4194
+
+ssa:
+  name: Salvador
+  short: SSA
+  lat: -12.9714
+  lon: -38.5014
